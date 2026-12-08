@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "id": "no_night_vision",
+  "version": "${version}",
+  "name": "No Night Vision Visuals",
+  "description": "Disables the night vision brightness effect on the client without removing the status effect.",
+  "environment": "client",
+  "entrypoints": {"client": ["ru.example.nonightvision.NoNightVisionClient"]},
+  "mixins": ["no_night_vision.mixins.json"],
+  "depends": {
+    "fabric-api": ">=0.141.6+1.21.11",
+    "fabricloader": ">=0.20.1",
+    "minecraft": "1.21.11",
+    "java": ">=21"
+  }
+}

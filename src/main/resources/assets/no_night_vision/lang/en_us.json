@@ -1,0 +1,6 @@
+{
+  "key.category.no_night_vision.controls": "No Night Vision",
+  "key.no_night_vision.toggle": "Toggle night vision brightness",
+  "message.no_night_vision.hidden": "Night vision brightness: hidden",
+  "message.no_night_vision.visible": "Night vision brightness: visible"
+}

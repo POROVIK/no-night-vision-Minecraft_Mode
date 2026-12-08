@@ -1,0 +1,6 @@
+{
+  "key.category.no_night_vision.controls": "No Night Vision",
+  "key.no_night_vision.toggle": "Переключить осветление от ночного зрения",
+  "message.no_night_vision.hidden": "Осветление ночного зрения: отключено",
+  "message.no_night_vision.visible": "Осветление ночного зрения: включено"
+}
